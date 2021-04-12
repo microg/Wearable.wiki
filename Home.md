@@ -14,3 +14,5 @@ Eureka! Wear works on microG!
 I am using the Sony SW3.
 
 The only thing that I was unable to do, was get my non Sony watchface to work, "Weather Time for Wear." That is the only watchface that I like.
+
+Edit: I had a problem where my phone would ring once and go to voicemail. I uninstalled the GMS version, and afterwards, my watch is still paired, and my calls do not ring once and go to VM.
